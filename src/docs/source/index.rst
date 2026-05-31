@@ -52,6 +52,7 @@ for schema detection and DataFrame conversion.
 
    handlers/overview
    handlers/column-rows
+   handlers/columnar
 
 Extensibility Model
 -------------------
